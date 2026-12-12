@@ -1,0 +1,5 @@
+# All search engines and crawlers are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://rhrk30.rotarylatvia.org/sitemap.xml

@@ -297,6 +297,33 @@ body.viewer-open { overflow:hidden; }
   .hero-logo { order:-1; width:84px; }
 }
 @media print { .hero-cta, .btn-row { display:none !important; } }
+
+.toc details { margin-top:0; }
+@media (max-width:560px) { .kicker { letter-spacing:.1em; font-size:.82rem; } }
+/* layout fix v3: keep page images in proportion, cap widths, two-column reading on desktop */
+.page-visual img, .lightbox-img { height:auto; }
+.page-visual img { max-width:840px; margin:0 auto; }
+.layout { max-width:1480px; margin:24px auto 80px; }
+.toolbar-inner, .hero-inner, .footer-inner { max-width:1480px; }
+.page-card, body[data-lang="lv"] .page-card { grid-template-columns:minmax(300px,520px) minmax(0,1fr); }
+body[data-lang="lv"] .page-visual { position:sticky; top:92px; }
+.page-text p, .page-text li, .page-text h2, .page-text h3, .lv-text p { max-width:75ch; }
+.toc details > summary { list-style:none; font-weight:800; color:var(--blue2); margin:0 0 10px; }
+.toc details > summary::-webkit-details-marker { display:none; }
+@media (max-width:900px) {
+  .page-card, body[data-lang="lv"] .page-card { grid-template-columns:1fr; padding:14px; }
+  body[data-lang="lv"] .page-visual, .page-visual { position:relative; top:auto; }
+  .page-visual img { max-width:100%; }
+  .toc { padding:14px 16px; }
+  .toc details > summary { margin:0; cursor:pointer; }
+  .toc details > summary::after { content:" ▾"; }
+  .toc details[open] > summary { margin-bottom:10px; }
+  .toolbar-inner { padding:8px 12px; flex-wrap:nowrap; }
+  .lang-switch a { padding:7px 12px; }
+  .actions a { padding:7px 12px; font-size:.9rem; }
+  .actions a[href="#pages"] { display:none; }
+  .page-text { padding:16px; }
+}
 </style>
 </head>
 <body data-lang="lv">
@@ -317,10 +344,9 @@ body.viewer-open { overflow:hidden; }
 </div>
 </nav>
 <main class="layout" id="pages">
-<nav aria-label="Saturs" class="toc">
-<h2>Saturs</h2><a href="#about">Par klubu</a>
+<nav aria-label="Saturs" class="toc"><details open=""><summary>Saturs</summary>
+<a href="#about">Par klubu</a>
 <a href="#contact">Kontakti</a>
-
 <a data-page="1" href="#page-01">30 gadi</a>
 <a data-page="4" href="#page-04">Dibināšana</a>
 <a data-page="5" href="#page-05">Īsa vēsture</a>
@@ -339,9 +365,8 @@ body.viewer-open { overflow:hidden; }
 <a data-page="54" href="#page-54">Kluba dzīve</a>
 <a data-page="62" href="#page-62">Biedri</a>
 <a data-page="66" href="#page-66">Nākotnes projekts</a>
-</nav>
+</details></nav>
 <section>
-
 <section aria-labelledby="about-h" class="trust" id="about">
 <h2 id="about-h">Par Rīgas Hanzas Rotary klubu</h2>
 <div class="about-grid">
@@ -362,7 +387,6 @@ body.viewer-open { overflow:hidden; }
 <div class="quotes"><blockquote><p>“Stipendija bija ne tikai finansiāls atbalsts, bet arī spēcīgs iedrošinājums un uzticības apliecinājums laikā, kad mērķis vēl bija ceļā uz sasniegšanu.”</p><footer>— Sandis Mauriņš, ārsts-rezidents neiroloģijā, RHRK stipendiāts (<a href="#page-19">avots: 19. lpp.</a>)</footer></blockquote><blockquote><p>“Jūsu darbs un ticība jaunajiem profesionāļiem reāli veido pamatu stiprai un attīstītai sabiedrībai!”</p><footer>— Elvijs Vanags, inženierzinātņu speciālists, RHRK stipendiāts (<a href="#page-20">avots: 20. lpp.</a>)</footer></blockquote></div>
 </section>
 <p class="hint">Grāmatas lapas ir zemāk. Uzklikšķiniet uz lapas attēla, lai to atvērtu pilnekrānā; ar bultām var pāriet uz nākamo vai iepriekšējo lapu.</p>
-
 <article class="page-card" id="page-01">
 <div class="page-visual">
 <a aria-label="Atvērt 1. lappuses attēlu" href="../assets/pages/page-01.webp" target="_blank">
@@ -1000,7 +1024,6 @@ body.viewer-open { overflow:hidden; }
 <aside class="president"><p><strong>Kluba sanāksmes</strong></p><p>Otrdienās plkst. 12.00<br/>Viesnīca „Monika”, Elizabetes iela 21, Rīga</p></aside>
 </div>
 </section>
-
 </section>
 </main>
 <div aria-label="Oriģinālās lapas priekšskatījums" aria-modal="true" class="lightbox" id="page-viewer" role="dialog" tabindex="-1">
@@ -1108,6 +1131,15 @@ document.addEventListener('keydown', event => {
   if (event.key === 'ArrowLeft') showPreviousPage();
   if (event.key === 'ArrowRight') showNextPage();
 });
+
+// On small screens start with the table of contents collapsed.
+(function () {
+  var d = document.querySelector('.toc details');
+  if (d && window.matchMedia('(max-width:900px)').matches) d.removeAttribute('open');
+  document.querySelectorAll('.toc a').forEach(function (a) {
+    a.addEventListener('click', function () { if (window.matchMedia('(max-width:900px)').matches) d.removeAttribute('open'); });
+  });
+})();
 </script>
 </body>
 </html>

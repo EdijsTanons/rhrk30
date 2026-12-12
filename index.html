@@ -6,7 +6,10 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/><title>Riga Hansa Rotary Club 30 – 30th anniversary book (1996–2026)</title>
 <meta content="Bilingual web edition of the Riga Hansa Rotary Club 30th anniversary booklet: the club's history since 1996, service projects, scholarships, youth work, Ukraine aid, friend clubs and members." name="description"/>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
-<meta name="google-site-verification" content="m6YZce5zAtWkirCEICIdWwK_VJRTO0EfqoX5gxGxuCM"/>
+<meta content="m6YZce5zAtWkirCEICIdWwK_VJRTO0EfqoX5gxGxuCM" name="google-site-verification"/>
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/assets/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/assets/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="https://rhrk30.rotarylatvia.org/" rel="canonical"/>
 <link href="https://rhrk30.rotarylatvia.org/" hreflang="en" rel="alternate"/>
 <link href="https://rhrk30.rotarylatvia.org/lv/" hreflang="lv" rel="alternate"/>
@@ -38,8 +41,9 @@
    "name": "Rīgas Hanzas Rotary klubs",
    "alternateName": [
     "Riga Hansa Rotary Club",
-    "RHRK",
-    "Rotary Club Riga Hansa"
+    "Rīga Hanza Rotary klubs",
+    "Riga Hanza Rotary Club",
+    "RHRK"
    ],
    "foundingDate": "1996-05-17",
    "url": "https://rhrk30.rotarylatvia.org/",
@@ -52,6 +56,33 @@
     "@type": "Organization",
     "name": "Rotary International",
     "url": "https://www.rotary.org/"
+   },
+   "logo": "https://rhrk30.rotarylatvia.org/assets/apple-touch-icon.png",
+   "sameAs": [
+    "https://rotarylatvia.org/klubi/riga-hanza-rotary-klubs/",
+    "https://www.facebook.com/RigaHansaRotary/",
+    "https://my.rotary.org/en/domui/club/51a104d2-1263-4291-aa20-71106d6b3824/details"
+   ],
+   "description": "The Riga Hansa Rotary Club was founded on 17 May 1996 and is the second Rotary club in Latvia. It is part of Rotary International, the worldwide organisation that brings together professionals and business leaders to serve their communities, promote high ethical standards and advance peace.",
+   "location": {
+    "@type": "Place",
+    "name": "Viesnīca Monika",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Elizabetes iela 21",
+     "addressLocality": "Rīga",
+     "addressCountry": "LV"
+    }
+   },
+   "member": {
+    "@type": "OrganizationRole",
+    "roleName": "President",
+    "startDate": "2026-07-01",
+    "endDate": "2027-06-30",
+    "member": {
+     "@type": "Person",
+     "name": "Ieva Zauberga"
+    }
    }
   },
   {
@@ -126,9 +157,6 @@
  ]
 }
 </script>
-
-
-
 <style>
 :root {
   --blue:#174a8b;
@@ -224,18 +252,61 @@ body.viewer-open { overflow:hidden; }
 .lang-switch a { border:0; border-radius:999px; padding:9px 16px; background:transparent; color:var(--blue2); font-weight:700; text-decoration:none; }
 .lang-switch a.active { background:var(--blue); color:white; box-shadow:0 8px 20px rgba(23,74,139,.24); }
 .lv-text p { margin:.6rem 0; }
+
+:root { --blue:#17458f; --blue2:#0d2f66; --gold:#f7a81b; }
+.hero { background:radial-gradient(circle at 12% 18%, rgba(247,168,27,.55), transparent 22rem), linear-gradient(135deg,var(--blue2),var(--blue)); }
+.hero-inner { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:clamp(16px,4vw,60px); align-items:center; }
+.hero-logo { width:clamp(96px,13vw,190px); height:auto; filter:drop-shadow(0 10px 24px rgba(0,0,0,.25)); }
+.hero-cta { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
+.hero-cta a { text-decoration:none; font-weight:800; border-radius:999px; padding:11px 20px; }
+.hero-cta .primary { background:var(--gold); color:#14233a; }
+.hero-cta .ghost { border:1px solid rgba(255,255,255,.55); color:white; }
+.trust { background:white; border:1px solid var(--line); border-radius:26px; box-shadow:var(--shadow); padding:clamp(18px,3vw,32px); margin-bottom:24px; }
+.trust h2 { margin:0 0 14px; color:var(--blue2); font-size:clamp(1.35rem,2.4vw,1.8rem); }
+.about-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,300px); gap:24px; align-items:start; }
+.president { background:#f3f7ff; border:1px solid var(--line); border-radius:18px; padding:16px 18px; }
+.president p { margin:.3rem 0; }
+.president .note { color:var(--muted); font-size:.92rem; }
+.stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.stat { border:1px solid var(--line); border-radius:18px; padding:16px; background:linear-gradient(180deg,#fff,#f7faff); }
+.stat .num { display:block; font-size:clamp(1.35rem,2.2vw,1.75rem); font-weight:900; color:var(--blue); line-height:1.15; letter-spacing:-.02em; }
+.stat .lbl { display:block; margin-top:6px; }
+.stat .src { display:inline-block; margin-top:8px; font-size:.82rem; color:var(--muted); }
+.projects { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.project { border:1px solid var(--line); border-top:4px solid var(--gold); border-radius:18px; padding:16px 18px; display:flex; flex-direction:column; }
+.project h3 { margin:0 0 6px; color:var(--blue2); font-size:1.08rem; }
+.project p { margin:0 0 10px; flex:1; }
+.project a { font-weight:800; text-decoration:none; }
+.quotes { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+.quotes blockquote { margin:0; padding:18px 20px; border-left:4px solid var(--gold); background:#fffaf0; border-radius:0 18px 18px 0; }
+.quotes blockquote p { margin:0 0 10px; font-size:1.05rem; font-style:italic; }
+.quotes footer { color:var(--muted); font-size:.92rem; }
+.hint { color:var(--muted); margin:0 0 20px; }
+.contact-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,320px); gap:24px; align-items:start; }
+.btn-row { display:flex; gap:10px; flex-wrap:wrap; margin:14px 0; }
+.btn-row a { text-decoration:none; font-weight:800; border-radius:999px; padding:10px 16px; border:1px solid var(--line); background:white; }
+.btn-row a.primary { background:var(--blue); color:white; border-color:var(--blue); }
+.partners { margin:.4rem 0 0 1.1rem; padding:0; }
+.footer a { color:#ffd27a; }
+.footer p { margin:.4rem 0; }
+.footer-links { display:flex; gap:18px; flex-wrap:wrap; margin-top:12px; }
+@media (max-width:1100px) { .stats, .projects { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:560px) { .stats, .projects { grid-template-columns:1fr; } }
+@media (max-width:900px) {
+  .about-grid, .contact-grid { grid-template-columns:1fr; }
+  .hero-inner { grid-template-columns:1fr; }
+  .hero-logo { order:-1; width:84px; }
+}
+@media print { .hero-cta, .btn-row { display:none !important; } }
 </style>
 </head>
 <body data-lang="en">
 <header class="hero">
-<div class="hero-inner">
-<div class="kicker">Bilingual web edition</div>
-
+<div class="hero-inner"><div>
+<div class="kicker">Anniversary book · 1996–2026</div>
 <h1>Riga Hansa Rotary Club 30</h1>
-
-<p class="subtitle">English web translation with the original Latvian booklet pages preserved as visual references.</p>
-
-</div>
+<p class="subtitle">The second Rotary club in Latvia. For thirty years we have served our community – supporting education, young people, people with special needs and Ukraine, together with friends around the world.</p>
+<div class="hero-cta"><a class="primary" href="#about">About the club</a><a class="ghost" href="#contact">Contact us</a></div></div><img alt="Rotary International emblem" class="hero-logo" height="240" src="assets/rotary-wheel.png" width="240"/></div>
 </header>
 <nav aria-label="Language and document tools" class="toolbar">
 <div class="toolbar-inner">
@@ -248,7 +319,8 @@ body.viewer-open { overflow:hidden; }
 </nav>
 <main class="layout" id="pages">
 <nav aria-label="Contents" class="toc">
-<h2>Contents</h2>
+<h2>Contents</h2><a href="#about">About the club</a>
+<a href="#contact">Contact</a>
 
 <a data-page="1" href="#page-01">30 years</a>
 <a data-page="4" href="#page-04">Founding</a>
@@ -270,10 +342,27 @@ body.viewer-open { overflow:hidden; }
 <a data-page="66" href="#page-66">Future project</a>
 </nav>
 <section>
-<div class="intro">
-<h2>How to use this page</h2>
-<p>Use the language switch above to move between the English translation and the original Latvian view. Each page keeps the original PDF image for visual context, while the translated text is presented as editable HTML. Click any original page image to open a full-screen preview with next and previous page controls.</p>
+
+<section aria-labelledby="about-h" class="trust" id="about">
+<h2 id="about-h">About the Riga Hansa Rotary Club</h2>
+<div class="about-grid">
+<div><p>The Riga Hansa Rotary Club was founded on 17 May 1996 and is the second Rotary club in Latvia. It is part of Rotary International, the worldwide organisation that brings together professionals and business leaders to serve their communities, promote high ethical standards and advance peace.</p><p>We belong to Rotary International District 2405 together with clubs in Sweden. Our projects have been carried out with friend clubs in Norway, Germany, Turkey and Denmark and with the support of The Rotary Foundation.</p></div>
+<aside class="president"><p>Club president for the 2026–27 Rotary year: <strong>Ieva Zauberga</strong></p><p class="note">The club president is elected by the members in a democratic vote for a one-year term.</p></aside>
 </div>
+</section>
+<section aria-labelledby="stats-h" class="trust">
+<h2 id="stats-h">30 years in numbers</h2>
+<div class="stats"><div class="stat"><span class="num">1996</span><span class="lbl">founded on 17 May – the second Rotary club in Latvia</span><a class="src" href="#page-04">source: page 4</a></div><div class="stat"><span class="num">EUR 293,440</span><span class="lbl">invested by the club in projects over 30 years</span><a class="src" href="#page-42">source: page 42</a></div><div class="stat"><span class="num">USD 739,289</span><span class="lbl">plus EUR 95,481 raised together with friend clubs and The Rotary Foundation</span><a class="src" href="#page-42">source: page 42</a></div><div class="stat"><span class="num">EUR 64,864</span><span class="lbl">in scholarships with the Vītols Fund, 2007–2026</span><a class="src" href="#page-20">source: page 20</a></div><div class="stat"><span class="num">~100</span><span class="lbl">computers delivered to rural schools in 2019</span><a class="src" href="#page-23">source: page 23</a></div><div class="stat"><span class="num">21</span><span class="lbl">club members are Paul Harris Fellows</span><a class="src" href="#page-64">source: page 64</a></div></div>
+</section>
+<section aria-labelledby="proj-h" class="trust">
+<h2 id="proj-h">Key projects</h2>
+<div class="projects"><article class="project"><h3>Cerību spārni (Wings of Hope)</h3><p>Since 2018 we have supported this association in Sigulda, which serves 148 people with special needs. Our 30th anniversary project: Spāre Manor.</p><a href="#page-30">Read in the book →</a></article><article class="project"><h3>Student scholarships</h3><p>Together with the Vītols Fund we support talented students – future doctors, engineers and teachers.</p><a href="#page-19">Read in the book →</a></article><article class="project"><h3>Computers for rural schools</h3><p>In 2019 we brought nearly 100 computer systems from Sweden and prepared them for Latvian rural schools.</p><a href="#page-23">Read in the book →</a></article><article class="project"><h3>Aid to Ukraine</h3><p>From the “Children of War” project in 2015 to aid convoys with the association Tavi Draugi and Global Grant projects in Kyiv and Vinnytsia.</p><a href="#page-34">Read in the book →</a></article><article class="project"><h3>Young people and education</h3><p>Team mathematics olympiads, RYLA seminars, support for young talents and the Possible Mission programme.</p><a href="#page-21">Read in the book →</a></article><article class="project"><h3>Friend clubs</h3><p>Kongsberg (Norway, since 1997), Münster (Germany, 2004), Alanya (Turkey, 2019), Aalborg (Denmark, 2025).</p><a href="#page-43">Read in the book →</a></article></div>
+</section>
+<section aria-labelledby="quotes-h" class="trust">
+<h2 id="quotes-h">In their words</h2>
+<div class="quotes"><blockquote><p>“The scholarship was not only financial support, but also strong encouragement and a sign of trust at a time when the goal was still on the way to being achieved.”</p><footer>— Sandis Mauriņš, resident physician in neurology, RHRK scholarship recipient (<a href="#page-19">source: page 19</a>)</footer></blockquote><blockquote><p>“Your work and belief in young professionals truly create the foundation for a strong and developed society.”</p><footer>— Elvijs Vanags, engineer, RHRK scholarship recipient (<a href="#page-20">source: page 20</a>)</footer></blockquote></div>
+</section>
+<p class="hint">The book pages follow below. Click any original page image to open it full-screen and use the arrows to move between pages. Use the language switch to read the original Latvian edition.</p>
 
 <article class="page-card" id="page-01">
 <div class="page-visual">
@@ -286,7 +375,6 @@ body.viewer-open { overflow:hidden; }
 <h2>Riga Hansa Rotary Club</h2>
 <p>30</p>
 </div>
-
 </article>
 <article class="page-card" id="page-02">
 <div class="page-visual">
@@ -316,7 +404,6 @@ body.viewer-open { overflow:hidden; }
 <li>Will it be beneficial to all concerned?</li>
 </ul>
 </div>
-
 </article>
 <article class="page-card" id="page-03">
 <div class="page-visual">
@@ -329,7 +416,6 @@ body.viewer-open { overflow:hidden; }
 <h2>The Flag Song of the Latvian Rotary Clubs</h2>
 <p>Words by Māra Zālīte and music by Ivars Vīgners, a member of the Riga Hansa Rotary Club. This Flag Song was established by the Riga Hansa Rotary Club and is sung at the opening of the club meeting on the first Monday of every month. Later it was adopted by all Rotary clubs in Latvia.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-04">
 <div class="page-visual">
@@ -345,7 +431,6 @@ body.viewer-open { overflow:hidden; }
 <p>We are in a joint district with Sweden and part of the Swedish clubs. The district was No. 2410; today the number has changed to 2405, in association with Rotary in Sweden. From the very beginning, our projects, meetings and participation in district events have been closely connected with the Swedish Rotary movement. This broadened our international scope and helped us become better acquainted with Rotarian traditions and aims. The restoration of the Riga club in an independent Latvian state became possible in 1992. On 5 March 1996 Rotary International accepted RHRK into the worldwide Rotary family.</p>
 <p>Captions: RHRK members at the time of founding in 1996. Viktors Kulbergs and District Governor Hugo Keller show the charter certificate of the Riga Hansa Rotary Club.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-05">
 <div class="page-visual">
@@ -358,12 +443,11 @@ body.viewer-open { overflow:hidden; }
 <h2>A brief history</h2>
 <h3>Rotary activities and sources of information</h3>
 <p>On 9 March 1998, under the leadership of the Riga Hansa Rotary Club, the Latvian Rotary monthly magazine began publication. Its editor-in-chief was club member and theologian Vilis Vārsbergs. The magazine, titled Rotkalis Latvijai, was initially published in print. Later, as communication moved into the digital environment, its role diminished, because contact now takes place through Rotary websites, WhatsApp groups and other channels. Our club has created WhatsApp announcement, greeting and information pages. It is a pleasure when, on members' name days and birthdays, these pages fill with flowers and warm wishes.</p>
-<p>The Rotary movement in Latvia can be read about in the Latvian National Encyclopedia entry at enciklopedia.lv/skirklis/91605. RHRK members also took part in preparing this entry.</p>
+<p>The Rotary movement in Latvia can be read about in the Latvian National Encyclopedia entry at <a href="https://enciklopedia.lv/skirklis/91605">enciklopedia.lv/skirklis/91605</a>. RHRK members also took part in preparing this entry.</p>
 <p>A key element of the Rotary movement is the bond and continuity between generations. The only living participant of a pre-war Rotary club in Latvia was Kārlis Skalders (1901-2001). He became the symbolic and also legal link that made it possible, after the restoration of Latvia's independence, to restore - rather than found anew - the Rotary movement in Latvia. Skalders' life story was published by Jumava under the title Laikmeta zīmē. The book connects the Rotary movement that began in free Latvia and was interrupted by the Soviet occupation. Rotary could be reborn only after the restoration of the Latvian state.</p>
 <p>Skalders was a student of the first graduating class of the University of Latvia, a participant in the Latvian War of Independence and the author of several books on medicine. His contribution was the restoration of the Riga Rotary Club: he had become a member in 1938 and, throughout the war and Soviet occupation, had secretly preserved the registration documents of the Riga Rotary Club. When the opportunity arose to restore Rotary in Latvia, Skalders became the living link between pre-war Rotarians and the future Rotarians of Latvia in the 1990s.</p>
 <p>Caption: At the conference marking Kārlis Skalders' 100th birthday, RHRK member Guntis Bērziņš gave an address. Skalders' book is presented to Rotarians, supporters of Rotary, libraries and many readers.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-06">
 <div class="page-visual">
@@ -382,7 +466,6 @@ body.viewer-open { overflow:hidden; }
 <p>At that time there were already 14 Rotary clubs - Riga, Riga Hansa, Kuldīga, Liepāja, Valmiera, Rīdzene, Talsi, Ogre, Jelgava, Riga International, Valka, Jūrmala, Tukums, Ventspils and Salaspils - as well as the youth Riga Rotaract Club. In 2000 the Gulbene Rotary Club, for which we are “godfathers,” and the Cēsis Rotary Club were also founded.</p>
 <p>In November 2000, at the initiative of the Riga Hansa Rotary Club, members of all clubs issued an appeal to Latvia. Its closing words were: “We call on everyone who has enough common sense, moral backbone and courage to oppose corruption of every kind! Let us make it impossible in Latvia!” This appeal remains valid for Rotarians to this day. Corruption still gnaws at Latvia and, although it is decreasing, the duty and moral responsibility of every Rotarian is to place obstacles in its path and to uphold honesty, integrity and ethical conduct in all activity.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-07">
 <div class="page-visual">
@@ -405,7 +488,6 @@ body.viewer-open { overflow:hidden; }
 <p>John Kenny felt at home here - we saw it in his eyes when he met children supported by the Cēsis Rotarians. In children's eyes we must try to see our future.</p>
 <p>Caption: Riga Hansa Rotary Club members with their spouses during a meeting with Rotary International President John Kenny.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-08">
 <div class="page-visual">
@@ -422,7 +504,6 @@ body.viewer-open { overflow:hidden; }
 <p>Culture, truth and solidarity in the broadest sense are at the center of Rotary thinking: the culture of business, human relations, organization and cooperation. Participation in Rotary, based on strict ethical requirements, creates trust among members and a shared positive atmosphere that cannot be fully expressed in words. No loud criticism or reproach is needed; the environment itself and the responsibility it brings educate and organize people. In Latvia it is an honor to be part of the Rotary movement and to work alongside so many outstanding personalities in their professions. In Latvia and Northern Europe, we know, Rotarians have always stood on the side of humane and solidaristic values.</p>
 <p>Rotary is an affirmation of humanity, not of political power or of institutions. Rotary provides space for people to become involved individually through their own club, thereby joining two impulses: be yourself and be together with others. If Paul Harris initially put forward the motto “service, not self,” he later changed it to “service beyond self.”</p>
 </div>
-
 </article>
 <article class="page-card" id="page-09">
 <div class="page-visual">
@@ -438,7 +519,6 @@ body.viewer-open { overflow:hidden; }
 <p>The breadth of the Rotary movement is reflected in its commitments: conflict resolution and peace where there is war; understanding where there is disharmony; food security where there is hunger; health protection where there is disease; education where there is illiteracy; and sustainable economic development where there is poverty.</p>
 <p>The challenge for contemporary Europe is sustainability: the sustainability of the euro as a currency, of the European Union as a union of states, of the EU budget and more. It is in our interest as Rotarians to support this sustainability, if only to affirm the highest values of European civilization - not merely what will happen to finances, but freedom, human rights, democracy and social responsibility. The crisis that has swept Europe can also be overcome by relying on values long understood in the Rotary movement: truth, solidarity, assistance and responsibility. With such a program, Rotary covers the world's main problems and, as we can see, is able to offer people, ideas, finances and solutions.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-10">
 <div class="page-visual">
@@ -454,7 +534,6 @@ body.viewer-open { overflow:hidden; }
 <p>“If one may use the word aristocracy - not in the sense of a bourgeois class, but in the sense of ARISTOCRACY of personal growth and the desire to do charity - then this is a word that can be allowed when speaking about Rotary. The Rotary movement is significant precisely as a community of personalities, not merely an association, but something higher and nobler. It carries the ancient Christian message of mercy, help and growth into modern society, showing the ability to see and understand sorrow, to be empathetic and not only pragmatic.</p>
 <p>Since 2022, clouds of war have thickened all over the world. Perhaps future Rotary must take on one of its psychotherapeutic missions: how to heal citizens beyond our borders who have become infected with violence, imperialism and the desire to wage war, because otherwise the idea of peace is only a fiction. Rotary International President R. Gordon McInally, elected for 2023-2024, paid special attention to mental health and Rotary's desire to achieve peace, but also to creating a situation in which warfare never starts anywhere. Rotary International's POLIO project to eradicate poliomyelitis has been successful; should not anti-violence - anti-thanatos, standing against the cult of death - the expulsion of the desire for death from the minds that promote war, be a cause worthy of Rotary's global mission? Therefore, to be in Rotary is also to bear responsibility for the fate of the West and of a free civilization.”</p>
 </div>
-
 </article>
 <article class="page-card" id="page-11">
 <div class="page-visual">
@@ -473,7 +552,6 @@ body.viewer-open { overflow:hidden; }
 <h3>Jānis Andersons, governor 2016-2017</h3>
 <p>“To be a Rotarian is a conscious and free choice. To be a Rotarian means to experience meaningful life experience and the joy of giving. The foundation of every Rotarian is a well-organized Rotary club. Through Rotary, together we can accomplish good things throughout the world.”</p>
 </div>
-
 </article>
 <article class="page-card" id="page-12">
 <div class="page-visual">
@@ -489,7 +567,6 @@ body.viewer-open { overflow:hidden; }
 <p>“The Rotary Foundation finances Rotary club projects and various Rotary programs that make Rotary known in the world and affect the lives of many people beyond Rotary. In 1986 the Rotary Foundation began, and still leads, the fight to eradicate poliomyelitis from the Earth. The Rotary Foundation is funded only by voluntary donations from Rotary members and other donors; therefore it is every Rotary member's honorable duty to support the Rotary Foundation with voluntary contributions.</p>
 <p>As District 2405 Rotary Foundation Chair, I am pleased to have the opportunity to spread knowledge about the Rotary Foundation in our district, help clubs prepare and implement their projects, and encourage Rotary members to donate to the Rotary Foundation's charitable funds in order to make the world better.”</p>
 </div>
-
 </article>
 <article class="page-card" id="page-13">
 <div class="page-visual">
@@ -511,7 +588,6 @@ body.viewer-open { overflow:hidden; }
 </ul>
 <p>Our Rotary “daughters,” Jūlija Brauere and Elīna Bukša, received a good education and today carry Latvia's name into the world. A Matching Grant project was begun in Ķekava (USD 82,000 = EUR 75,516) with the aim of involving young people in purposeful leisure activities and teaching a humane attitude toward others. By doing good works we gained friend clubs in Germany, Sweden, Norway and England, and everywhere we also enjoyed municipal support. Yet not everything that was invested continued. For various reasons - including changes in municipal strategies, school closures and political changes in the country - some of our projects did not achieve sustainability.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-14">
 <div class="page-visual">
@@ -530,7 +606,6 @@ body.viewer-open { overflow:hidden; }
 <p>In 2010 a soup kitchen was created and funds were allocated for its operation, totaling LVL 1,620. In all, RHRK provided EUR 4,594 for meals. Cibla Secondary School also received a donation of LVL 3,000 with the support of club member Māris Slokenbergs. With this money, two woodworking lathes, a planer, a circular saw, a bandsaw, a sanding machine, vices and other smaller tools were purchased so that the boys' home-economics room could function effectively. In the girls' home-economics room, a new stove and sewing machine were purchased, and members of the dance group received new traditional footwear. In 2011 RHRK sponsored regular dinners in the Cibla Secondary School boarding section for children from eight families. Four excursions were also organized using club funds: to the AHHAA Centre in Tartu, to a theatre performance in Riga, to the Aglona Bread Museum and to Valmiera for an excursion and theatre performance. It is good to have anniversaries, because then one can truly evaluate what has been done. And much has been done.</p>
 <p>Thank you to the Riga Hansa Rotary Club on behalf of Cibla Secondary School and from me personally. May each of you have good health and inspiration to continue doing good - truly and from the heart. With respect, Marija Kārkla.”</p>
 </div>
-
 </article>
 <article class="page-card" id="page-15">
 <div class="page-visual">
@@ -547,7 +622,6 @@ body.viewer-open { overflow:hidden; }
 <p>The director of the Lejasstrazdi Children's Home actively sought support for “her children” wherever she could and found us. For ten years we supported various children's events and initiatives. In 2002, with our support, the winners of the children's home competitions “Superboy” and “Supergirl” travelled to Rovaniemi.</p>
 <p>Caption: A gift of musical instruments to Cibla School. Rotarians Dace Penke and Toms Siliņš with pupils and teacher Marija Kārkla. Toms Siliņš led a lesson, and when he asked what the pupils liked most, one girl answered: his smile.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-16">
 <div class="page-visual">
@@ -568,7 +642,6 @@ body.viewer-open { overflow:hidden; }
 <h3>Support program for rural schools in Latgale</h3>
 <p>During the crisis years, low-income rural families had the hardest time. We decided to visit schools far away in Latgale and signed cooperation agreements with four schools: Pušmucova, Aizgārša, Nukši and Mežvidi. The Rotary club helped the schools feed children from low-income families and purchase necessary teaching materials, while we gained good friends in Germany, Sweden, France and England. Our Rotarian friends in Rendsburg and Münster, Germany, responded. Caption: Lunch at Mežvidi Primary School.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-17">
 <div class="page-visual">
@@ -586,7 +659,6 @@ body.viewer-open { overflow:hidden; }
 <p>Total RHRK investment: USD 21,750 = EUR 21,750.</p>
 <p>Caption: Children of Rauda Boarding Primary School and Rotarian Gundega Zeltiņa.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-18">
 <div class="page-visual">
@@ -604,7 +676,6 @@ body.viewer-open { overflow:hidden; }
 <p>We regard help in obtaining a good education as one of the most important service goals of RHRK, because a wise young person will build a wise, ethical and responsible society. For 19 years, from 2007 to 2026, in cooperation with the Vītols Fund, RHRK and our Rotarians have financed 615 scholarships. Some students have already graduated and are successfully working in their professions; others are still studying. We maintain regular contact with the Vītols Fund, and the students themselves visit our club and report on their progress.</p>
 <p>Caption: On 17 May 2022, students - future teachers who received club scholarships that school year - visited the club: Elīza Anna Smilga, Liepāja University, mathematics teacher; Kristiāns Toms Saliņš, University of Latvia, mathematics teacher; and Katrīna Adijāne, Rēzekne Academy of Technologies, primary-school teacher.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-19">
 <div class="page-visual">
@@ -622,7 +693,6 @@ body.viewer-open { overflow:hidden; }
 <p>“Marking the club's 30th anniversary, I want to express heartfelt thanks for the opportunity to be a Viktors Kulbergs Memorial Scholar for four years. This support was not only a financial investment in my studies at RTU, but also an important sign of trust and a motivation to purposefully develop my professional path.</p>
 <p>My choice of study direction began largely with an opportunity provided by Gulbene District State Gymnasium: to travel to Germany to gather information for a scientific research paper. There I was hosted by a family whose father was the technical manager of a large woodworking company. Visiting the production facility, I was truly fascinated by how well-considered technical solutions can organize production so that a product is created with minimal physical effort from people. I was impressed by the level of automation - how precisely, effectively and harmoniously everything functioned. A year later I went to work at this company during the summer, and my interest in production processes only strengthened. That experience became the basis for my decision to study engineering sciences, focusing on production processes, automation and improving efficiency.”</p>
 </div>
-
 </article>
 <article class="page-card" id="page-20">
 <div class="page-visual">
@@ -642,7 +712,6 @@ body.viewer-open { overflow:hidden; }
 <h3>Libraries</h3>
 <p>Books have always been at the center of Rotarians' attention, because they provide knowledge, develop the mind and help people live. The schools in Vārme and Eleja, as well as the Gatarta Library, received the books they wanted. A large part was donated from our own home libraries. Books worth EUR 923 alone were purchased for the Gatarta Library.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-21">
 <div class="page-visual">
@@ -671,7 +740,6 @@ body.viewer-open { overflow:hidden; }
 <p>For several years we have supported school initiatives to take part in the young leaders' movement. In cooperation with the Kongsberg Rotary Club, the Norwegian Embassy and the RTU Student Business Incubator, we provide consultations to young people seeking support for the realization of their ideas.</p>
 <p>At the 2010 Christmas fair, the Riga Hansa Rotary Club was recognized with two achievements: E&amp;K, grade 4 of Garkalne Secondary School, for “lucky stones”; and Bluķis, Cēsis Vocational Secondary School, for wooden products.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-22">
 <div class="page-visual">
@@ -688,7 +756,6 @@ body.viewer-open { overflow:hidden; }
 <p>Christmas greeting cards prepared by Interact Riga and decorated with the help of Zvaigzne cafe visitors were delivered to their recipients - a social care center and a children's home - along with mandarins and gingerbread.</p>
 <p>The first projects are also supported financially. We take care not only on the club charter day but also take part in various other youth activities of the club. Five young people also participated in the Baltic Sea summer camp. Total: EUR 4,075.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-23">
 <div class="page-visual">
@@ -705,7 +772,6 @@ body.viewer-open { overflow:hidden; }
 <h3>Logistics challenges and team spirit</h3>
 <p>To deliver almost 100 computer sets to their destinations, careful planning was needed. We remember how, together with club member Arnis Salnājs, we undertook the logistics management.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-24">
 <div class="page-visual">
@@ -723,7 +789,6 @@ body.viewer-open { overflow:hidden; }
 <h3>The Latvian National Encyclopedia</h3>
 <p>In 2020 the Latvian National Encyclopedia included the entry “Rotary movement in Latvia,” describing Rotary's aims and tasks. There were many discussions, fact-gathering and a summary of Rotary work, including RHRK's contribution. Every Rotary deed brings its own investment, and our district also recognized this by financially supporting the project. Link to the entry: enciklopedia.lv/skirklis/91605.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-25">
 <div class="page-visual">
@@ -742,7 +807,6 @@ body.viewer-open { overflow:hidden; }
 <p>Jūlija became an artist of the Latvian National Ballet in 2013. Later she won first place in the “Crystal Slipper” competition in Ukraine, was a semi-finalist in the Valentina Kozlova International Ballet Competition in New York in 2013, and received the Boston Latvian Heritage Foundation “Oscar” award. In 2016 she won second place in the International Baltic Ballet Competition, and in 2017 a bronze medal at the South Korea International Ballet Festival. She received the Latvian National Opera Foundation award as best ballet soloist of the 2017/2018 season and the Latvian Dance Award 2019 in the category Classical Dance Performer. In 2017 she danced the role of Juliet in Romeo and Juliet at the Slovenian National Ballet in Maribor. In 2020 she danced Odette-Odile in Swan Lake at the Cairo Opera Ballet in Egypt.</p>
 <p>Caption: Ballet performance in 2023, La Fille mal gardée.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-26">
 <div class="page-visual">
@@ -760,7 +824,6 @@ body.viewer-open { overflow:hidden; }
 <p>Elīna Bukša plays a 1723 Domenico Montagnana violin made available to her by the Queen Elisabeth Music Chapel. She herself says that she has learned most about violin playing from this outstanding instrument. “Music, of course, is wonderful, but do not forget simply to live,” the musician reminds us. From an interview on 22 December 2021.</p>
 <p>RHRK investment in Elīna's education: EUR 7,162.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-27">
 <div class="page-visual">
@@ -777,7 +840,6 @@ body.viewer-open { overflow:hidden; }
 <p>Alise believed firmly in her dream, and it came true. We believe she will also reach the highest peaks of world music. “I am indescribably grateful to everyone who was part of this great and emotional journey.” We are proud of you, Alise.</p>
 <p>For four years we helped Alise cover daily expenses with regular monthly support, totaling EUR 7,200 (2021-2025).</p>
 </div>
-
 </article>
 <article class="page-card" id="page-28">
 <div class="page-visual">
@@ -799,7 +861,6 @@ body.viewer-open { overflow:hidden; }
 </ul>
 <p>Caption: Unveiling of the Rotary plaque at the Youth Initiative Centre building in 2015. The centre is no longer located in this building.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-29">
 <div class="page-visual">
@@ -820,7 +881,6 @@ body.viewer-open { overflow:hidden; }
 <p>Total investment: EUR 65,683.</p>
 <p>Captions: Young people meet at the Ķekava Youth Initiative Centre in 2015. Basketball games were organized between police and youth teams. Young journalists learn how to interview.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-30">
 <div class="page-visual">
@@ -837,7 +897,6 @@ body.viewer-open { overflow:hidden; }
 <p>This long-standing cooperation became the basis for a broader international project. In 2023, after a visit by the Münster-Himmelreich Rotary Club to Cerību spārni, a donation of EUR 10,000 was received.</p>
 <p>Caption: Cerību spārni participants at practical work.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-31">
 <div class="page-visual">
@@ -852,7 +911,6 @@ body.viewer-open { overflow:hidden; }
 <p>A significant result of the project was also its impact on families: more than 35 carers or family members returned to the labor market.</p>
 <p>Captions: New workshop equipment was purchased. RHRK project curator Dace Penke with Eva Viļķina, leader of Cerību spārni. Eva has been the heart and soul of the association for more than 20 years. Her capacity for work and her ability to build a team and bring the idea of Cerību spārni to life in other municipalities are admirable.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-32">
 <div class="page-visual">
@@ -869,7 +927,6 @@ body.viewer-open { overflow:hidden; }
 <p>On 31 March 2026, Sigulda municipality held its annual awards ceremony in the field of social and health care for the second time, honoring professionals for their contribution to society. At this special event, words of gratitude were also expressed to those who provide support, encourage, strengthen and help people believe in a better tomorrow. The Riga Hansa Rotary Club received the “Patron of the Year” award for its support to the association Cerību spārni, financing the association's work.</p>
 <p>Caption: A warm and heartfelt gift from Cerību spārni to Latvia.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-33">
 <div class="page-visual">
@@ -887,7 +944,6 @@ body.viewer-open { overflow:hidden; }
 <p>Caption: Receiving the “Patron of the Year” award. From left: Ance Kaimiņa, deputy chair of the council; Eva Viļķina, chair of the board of Cerību spārni; Linards Kumskis, chair of the Sigulda Municipality Council; Dace Penke, RHRK project leader; Jevgeņijs Belezjaks, RHRK project coordinator; Sigma Ankrava, RHRK president; and Juris Jākobsons, RHRK project coordinator.</p>
 <p>The award recognized the construction of a lift suitable for people with disabilities at the Sigulda care center, the purchase of equipment for creative workshops and staff training. We are proud of good works and pleased by the recognition.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-34">
 <div class="page-visual">
@@ -906,7 +962,6 @@ body.viewer-open { overflow:hidden; }
 <p>Link mentioned in the booklet: karaberni.lv/2015/12/23/publicejam-akcijas-ukrainas-karaberni-budzetu/.</p>
 <p>In 2024 we supported a Ukrainian children's summer camp in Ķekava with EUR 524. Photo: RHRK member Argita Daudze.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-35">
 <div class="page-visual">
@@ -918,7 +973,6 @@ body.viewer-open { overflow:hidden; }
 <div class="page-text">
 <p>Captions: Children from Ukraine visit the Saeima, the Parliament of the Republic of Latvia, in Riga on 28 September 2015. A group of Ukrainian children visiting us for lunch.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-36">
 <div class="page-visual">
@@ -934,7 +988,6 @@ body.viewer-open { overflow:hidden; }
 <p>Thanks to the active work and experience of our District Rotary Foundation Chair, we received USD 25,000 from the newly established Ukraine Support Fund within the Rotary Foundation. With these funds, in cooperation with Riga International Rotary Club, bleeding-control dressing kits were purchased for frontline needs.</p>
 <p>Captions: Our co-financed Global Grant project GG2351640, “Supply of lifesaving medical equipment to the Kyiv Municipal Emergency Hospital,” was successfully completed. We have just received news that the generator we paid for (EUR 2,100) has already been connected and is operating at the Kyiv Heart Institute.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-37">
 <div class="page-visual">
@@ -948,7 +1001,6 @@ body.viewer-open { overflow:hidden; }
 <p>On 13 May 2025 we participated in a public hearing of testimonies from victims of the occupation of Crimea. The hearing was organized by RHRK member Argita Daudze, former Ambassador of Latvia to Ukraine (2011-2015), who shared reflections on the war in Ukraine and its impact on Latvia and Europe. The meeting took place in the Baltic Hall of the Saeima, where two Ukrainian representatives, Akhmet Chiygoz and Irina Sedova, spoke about the painful days they experienced and the genocide against the Tatar population.</p>
 <p>Captions: Argita Daudze speaks while Rotarians are among the audience. RHRK past president Jānis Andersons receives a letter of thanks in 2015 from Saeima Speaker Ināra Mūrniece for participation in the Children of War project.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-38">
 <div class="page-visual">
@@ -980,7 +1032,6 @@ body.viewer-open { overflow:hidden; }
 <li>Leverkusen Rotary Club, District 1810, Germany, participated in installing a lift at the Ērgļi elderly care home: USD 25,000.</li>
 </ul>
 </div>
-
 </article>
 <article class="page-card" id="page-39">
 <div class="page-visual">
@@ -1020,7 +1071,6 @@ body.viewer-open { overflow:hidden; }
 <li>Together with Le Havre Rotary Club, France, and specialists from Columbus Hospital, equipment was purchased for the Eye Centre at Gaiļezers Hospital: USD 3,000.</li>
 </ul>
 </div>
-
 </article>
 <article class="page-card" id="page-40">
 <div class="page-visual">
@@ -1061,7 +1111,6 @@ body.viewer-open { overflow:hidden; }
 <li>Skoyen Rotary Club, District 2310, Norway, purchased a minibus, kitchen equipment, teaching materials, a copier and teacher training for the Riga boarding school for deaf children: USD 21,000.</li>
 </ul>
 </div>
-
 </article>
 <article class="page-card" id="page-41">
 <div class="page-visual">
@@ -1097,7 +1146,6 @@ body.viewer-open { overflow:hidden; }
 </ul>
 <p>Total Matching Grant investment: USD 286,316.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-42">
 <div class="page-visual">
@@ -1115,7 +1163,6 @@ body.viewer-open { overflow:hidden; }
 <p>With the help of Rotarian friends and the international Rotary Foundation, it attracted: USD 739,289 and EUR 95,481.</p>
 <p>Thank you also to all Latvian Rotary clubs from Saldus, Ventspils, Jelgava, Jūrmala, Liepāja and Valka, who invited us to cooperate in various projects.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-43">
 <div class="page-visual">
@@ -1131,7 +1178,6 @@ body.viewer-open { overflow:hidden; }
 <p>Kongsberg Rotary Club has always emphasized practical cooperation with Latvia, marked by four main joint projects. From 1997, involving RHRK, they developed cooperation between Riga Technical University and Buskerud College in Kongsberg with the aim of helping RTU students acquire modern business-management knowledge and practice.”</p>
 <p>Caption: 17 May 1998, Norway's national day.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-44">
 <div class="page-visual">
@@ -1144,7 +1190,6 @@ body.viewer-open { overflow:hidden; }
 <p>In cooperation with the RTU Student Club, Kongsberg Rotary Club and the Norwegian Embassy, from 2011 to 2017 we provided mentoring consultations to young people who had founded start-ups, advising them both on product development and entrepreneurship.</p>
 <p>Captions: Mentoring sessions with RTU start-up students. Visiting Kongsberg in October 2019, at the Historic Aircraft Club. Rotarian J. E. Saugan.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-45">
 <div class="page-visual">
@@ -1157,7 +1202,6 @@ body.viewer-open { overflow:hidden; }
 <p>Kongsberg Rotary Club generously supported this program by sending Norwegian mentors to Riga ten times. For several years the Kongsberg Rotary Club gave two Latvian young people each year the opportunity to take part in a mountain hike in Norway. We sincerely thank Kongsberg Rotary Club for its friendship and support for Latvian youth, and especially the main promoter of projects and fellowship, our club's good friend and Paul Harris Fellow Jon Erik Saugan. Friendly meetings continue.</p>
 <p>Caption: Visiting the home of Cerību spārni in Sigulda in May 2025.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-46">
 <div class="page-visual">
@@ -1171,7 +1215,6 @@ body.viewer-open { overflow:hidden; }
 <p>Andris Kļaviņš writes: “In 2004, when the good works of the Riga Hansa Rotary Club had evidently reached further afield, several German Rotary clubs expressed interest in building closer cooperation with us, including Münster-Himmelreich Rotary Club. A delegation from the German club, led by that year's president Dr. Christian Fechtrup, visited Riga. As a result, a close friendship and joint participation in charitable activities developed between the Riga Hansa and Münster-Himmelreich clubs.”</p>
 <p>Captions: 2004, MHRK President Christian Fechtrup. In 2023, the most active maintainers of the friendship from the Münster club - Christian Fechtrup and Matthias Lueckertz. RHRK member Inta Sikora presents an RHRK group photo at a friendly meeting with RHRK member Andris Kļaviņš in Münster to Wolfgang Hoelker.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-47">
 <div class="page-visual">
@@ -1186,7 +1229,6 @@ body.viewer-open { overflow:hidden; }
 <p>The Münster Rotarians valued the results and sustainability of this project so highly that they agreed to participate in the next Global Grant project, “Cerību spārni - support for the development of new workshops for people with disabilities in Sigulda,” and donated EUR 10,000.</p>
 <p>In Riga on 17 May 2023, we celebrated our club's 27th anniversary together and congratulated four of our members on receiving Paul Harris Fellow awards. Here past district governor Jānis Andersons presents the award to Margarita Platace. When visiting Līgatne and Sigulda together, we naturally also stopped at the Cerību spārni project home.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-48">
 <div class="page-visual">
@@ -1199,7 +1241,6 @@ body.viewer-open { overflow:hidden; }
 <p>In 2025 it was our turn to travel to Münster. We experienced wonderful days among friends: walking through the city, travelling to Vischering Castle and visiting the Museum of Modern Art. Surrounded by a moat, Vischering Castle is located in North Rhine-Westphalia and acquired its present appearance in the sixteenth century, when the castle also served for defense. Among the many castles of the Münsterland region, it is one of the oldest and best preserved. Impressive.</p>
 <p>Caption: RHRK members together with Rotarians of the Himmelreich Rotary Club. Rotary truly is one large family.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-49">
 <div class="page-visual">
@@ -1216,7 +1257,6 @@ body.viewer-open { overflow:hidden; }
 <p>Already in September 2019 the Turkish Rotarians came to Riga for the first return visit.</p>
 <p>Captions: The city of Alanya, where we visited the Alanya Rotary Club. We travel by jeep into the mountains to experience the rhythm of life in a typical Turkish village and enjoy the rugged mountain nature. A symbolic Rotarian cake in international style - Turkey and Latvia.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-50">
 <div class="page-visual">
@@ -1228,7 +1268,6 @@ body.viewer-open { overflow:hidden; }
 <div class="page-text">
 <p>Captions: With Turkish Rotarians at the Saeima building in Riga. Together with Rotarians of the Alanya club in Riga in 2019. RHRK President Lauris Rasa and Alanya Rotary Club President Ayan Gedikoglu sign the friendship agreement, and our club president introduces RHRK activities.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-51">
 <div class="page-visual">
@@ -1244,7 +1283,6 @@ body.viewer-open { overflow:hidden; }
 <p>Thanks to a Global Grant Foundation project led by Alanya Rotary Club and Lake Oswego Rotary Club, in cooperation with the Rotary Foundation and its branches in Turkey, America and Australia, we have provided three newborn ventilators to Alanya State Hospital. We hope these devices will improve the health of many babies. Many thanks to everyone involved.</p>
 <p>Caption: Rotarians with three newborn ventilators at the hospital.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-52">
 <div class="page-visual">
@@ -1259,7 +1297,6 @@ body.viewer-open { overflow:hidden; }
 <p>“Denmark and Lithuania have for ten years been the framework for the 58 scholarships our club has maintained for young students in Lithuania and for 32 projects. In 2015 ICC Denmark-Lithuania was founded to maintain the good relations that had developed when Rotary in Lithuania was part of Denmark's District 1460 until 2014 and later as an independent district. There are more than 750 ICCs in the world, and it is a wonderful opportunity to learn about other nations' cultures, gain new friends and help one another,” says club president Kim Thrysø.</p>
 <p>Captions: RHRK secretary Ieva Zauberga tells the guests about the meaning of the Freedom Monument for Latvians. In the evening the guests enjoy Carmen at our beautiful Opera House. Cerību spārni resonated with our new Danish friends, who donated EUR 2,000 for the association's development. Kim Thrysø, ACRK president, and RHRK President Jevgeņijs Belezjaks exchange club pennants.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-53">
 <div class="page-visual">
@@ -1274,7 +1311,6 @@ body.viewer-open { overflow:hidden; }
 <p>Together we also walked through Old Riga and spent a wonderful introductory evening listening to one another's stories and future plans. Next year we are kindly invited to visit Aalborg City Rotary Club, and we certainly will.</p>
 <p>Captions: Beer in Latvia is quite good too. At the New Castle of Sigulda.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-54">
 <div class="page-visual">
@@ -1290,7 +1326,6 @@ body.viewer-open { overflow:hidden; }
 <p>“I knew that homestead, līgo, līgo, where Jānis' children were awaited: līgo! That homestead was decorated, līgo, līgo, with green oak branches. Līgo!”</p>
 <p>For nearly ten years RHRK Rotarians celebrated Midsummer Day at Guntis and Vija Belēvičs' Vecvārnas. It was an unforgettable time when folk traditions intertwined with Rotarian togetherness, human warmth, the magic of Midsummer night, scents from the lake, flowers from nearby fields, pitchers of beer from real Latvian breweries and dancing around large bonfires. And when maestro Imants Kokars, one of Latvia's most outstanding conductors and an RHRK member, set the correct pitch for the songs, the Midsummer nights became unforgettable moments in the history of the Riga Hansa Rotary Club.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-55">
 <div class="page-visual">
@@ -1304,7 +1339,6 @@ body.viewer-open { overflow:hidden; }
 <p>RHRK weekly lunches and events include invited speakers: notable personalities in Latvia, leading specialists in various fields and representatives of government. Latvian President Vaira Vīķe-Freiberga (1999-2007) is a supporter of our club, and her husband Imants Freibergs was an active RHRK member (1934-2026).</p>
 <p>Captions: The Midsummer bonfire at the Belēvičs' Vecvārnas was a symbol of mysticism, beauty, cosmic mystery and Rotarian fellowship. Juris Jākobsons and Andris Kļaviņš try to auction a food basket.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-56">
 <div class="page-visual">
@@ -1316,7 +1350,6 @@ body.viewer-open { overflow:hidden; }
 <div class="page-text">
 <p>Captions: RHRK members with their spouses and Vaira Vīķe-Freiberga at the center. RHRK members with Valdis Dombrovskis, Prime Minister of Latvia from 2011 to 2014 and now Executive Vice-President of the European Commission. Rotary projects are also projects of national significance and of promoting a prosperous society, supporting European values.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-57">
 <div class="page-visual">
@@ -1329,7 +1362,6 @@ body.viewer-open { overflow:hidden; }
 <p>On 3 February 2020, Latvian President Egils Levits visited us, and representatives from many Latvian Rotary clubs came to the meeting. Around 60 people took part in the lunch meeting.</p>
 <p>Captions: Tree planting at Likteņdārzs in 2016. Clean-up work in 2020.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-58">
 <div class="page-visual">
@@ -1344,7 +1376,6 @@ body.viewer-open { overflow:hidden; }
 <p>Our own members also often speak; for example, University of Latvia professor Andris Ambainis explains the possibilities, threats and advantages of artificial intelligence. Club meetings take place not only at the usual meeting place in Hotel Monika but also at off-site meetings.</p>
 <p>Caption: We visited the Rocket Bean coffee roastery, took part in a coffee tasting, tested the abilities of our noses and learned how to brew coffee correctly.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-59">
 <div class="page-visual">
@@ -1357,7 +1388,6 @@ body.viewer-open { overflow:hidden; }
 <p>Caption: RHRK meeting at Hanzas Perons in Riga on 11 February 2020. Architect Reinis Liepiņš, an award-winning architect of the year, introduced us to his project and revealed the difficulties that had to be overcome to build such an unusual building.</p>
 <p>Caption: On 23 September 2025 at the Botanical Garden in Riga. We returned with the idea of a rhododendron named after RHRK. A beautiful gift.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-60">
 <div class="page-visual">
@@ -1372,7 +1402,6 @@ body.viewer-open { overflow:hidden; }
 <p>The park pavilion at M. Valtera Street 3 in Liepāja was rebuilt from old photographs by Liepāja Rotary Club member Zigurds Kirhners. A restaurant now operates there.</p>
 <p>Caption: Liepāja Rotary Club member Valdis Skujiņš introduces guests to the vinyl-record exhibition arranged in Raitis Pavlovičs' music space Vinilkoks, whose collection includes 333 records with songs by Raimonds Pauls.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-61">
 <div class="page-visual">
@@ -1386,7 +1415,6 @@ body.viewer-open { overflow:hidden; }
 <p>Caption: The ceremony of passing the district governor's chain on 1 July 2025. Photo: a group of Rotarians in the University of Latvia Botanical Garden. The new governor is Jānis Teteris, already the fourth RHRK member to take on these duties.</p>
 <p>In 2025 a Latvian National Symphony Orchestra concert took place at the Congress House, attended by Rotarians.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-62">
 <div class="page-visual">
@@ -1401,7 +1429,6 @@ body.viewer-open { overflow:hidden; }
 <p>The club also included Guntis Belēvičs, Ingars Eriņš, Imants Freibergs, Ēvalds Ikaunieks, Juris Jurjāns, Aivars Kalniņš, Tīna Kukka, Tālis Millers, Dace Penke, Toms Siliņš and Edgars Šīns.</p>
 <p>Caption: First row from the left: Ilze Neparte-Saleniece, Signe Bāliņa, Margarita Platace, Elena Kulberga, Jānis Teteris in the center, Gundega Zeltiņa, Inta Sikora, Ināra Kārkliņa, Maija Kūle. Second row from the left: Juris Apsītis, Andris Ambainis, Viktors Puriņš, Andris Kļaviņš, Lauris Rasa, Māris Slokenbergs, Gundars Strautmanis, Guntis Bērziņš, Juris Jākobsons, Aivars Kalniņš, Ivars Knēts and Jānis Andersons.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-63">
 <div class="page-visual">
@@ -1415,7 +1442,6 @@ body.viewer-open { overflow:hidden; }
 <p>In 2026 the club also included Andris Ambainis, Aigars Milts, Aivars Kalniņš, Edijs Tanons, Ēvalds Ikaunieks, Ilze Neparte-Saleniece, Ingars Eriņš, Jānis Andersons, Juris Apsītis, Krišjānis Krūmiņš, Margarita Platace, Māris Slokenbergs, Signe Bāliņa, Toms Siliņš and Vineta Kaulača.</p>
 <p>Caption: First row from the left: Gundega Zeltiņa, Argita Daudze, Maija Kūle, Elena Kulberga, Jānis Teteris, Inta Sikora, Sigma Ankrava, Jevgeņijs Belezjaks and Dace Penke. Second row: Juris Jākobsons, Gundars Strautmanis, Andris Kļaviņš, Ieva Zauberga, Guntis Bērziņš, Mikus Lācis, Lauris Rasa and Juris Ozoliņš.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-64">
 <div class="page-visual">
@@ -1456,7 +1482,6 @@ body.viewer-open { overflow:hidden; }
 <li>Imants Freibergs, 1934-2026</li>
 </ul>
 </div>
-
 </article>
 <article class="page-card" id="page-65">
 <div class="page-visual">
@@ -1500,7 +1525,6 @@ body.viewer-open { overflow:hidden; }
 <li>Sigma Ankrava - 2025-2026</li>
 </ul>
 </div>
-
 </article>
 <article class="page-card" id="page-66">
 <div class="page-visual">
@@ -1517,7 +1541,6 @@ body.viewer-open { overflow:hidden; }
 <p>We have decided to continue cooperating with the association Cerību spārni, whose work is strongly oriented toward sustainability. Branches operate in Mālpils, Bauska, Iecava and Smiltene. Together with the chair of the association we are beginning to plan which of the current needs we can help solve. We already have a EUR 2,000 donation from our Danish friend club. But there are many needs. Several historically valuable houses belong to the manor. At present the most urgent need is to purchase equipment for the Spāre Manor cafe so that it can begin operating and generate income. The workshops and the Čaks room also need appropriate equipment.</p>
 <p>We invite our Rotarian friends to take part in the project and hope to create a new Global Grant project in the next Rotary year.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-67">
 <div class="page-visual">
@@ -1529,7 +1552,6 @@ body.viewer-open { overflow:hidden; }
 <div class="page-text">
 <p>Captions: Cafe. Painting studio. Leather-processing workshop. Čaks room.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-68">
 <div class="page-visual">
@@ -1543,7 +1565,6 @@ body.viewer-open { overflow:hidden; }
 <p>A rhododendron variety dedicated to us has been named after the RHRK club.</p>
 <p>Caption: The rhododendron named after Riga Hansa Rotary. Its author is Gunita Riekstiņa, breeder at the University of Latvia.</p>
 </div>
-
 </article>
 <article class="page-card" id="page-69">
 <div class="page-visual">
@@ -1557,8 +1578,24 @@ body.viewer-open { overflow:hidden; }
 <p>The booklet Riga Hansa Rotary Club - 30 was compiled by Maija Kūle and Gundega Zeltiņa.</p>
 <p>Photographs are from personal archives and LETA.</p>
 </div>
-
 </article>
+<section aria-labelledby="contact-h" class="trust" id="contact">
+<h2 id="contact-h">Get in touch</h2>
+<div class="contact-grid">
+<div>
+<p>If you would like to get to know the club, take part in our projects or support them, please contact us. Up-to-date club contact details are always available on the Rotary Latvia website.</p>
+<div class="btn-row">
+<a class="primary" href="https://rotarylatvia.org/klubi/riga-hanza-rotary-klubs/" rel="noopener">Contacts on rotarylatvia.org</a>
+<a href="https://www.facebook.com/RigaHansaRotary/" rel="noopener">Facebook</a>
+<a href="https://my.rotary.org/en/domui/club/51a104d2-1263-4291-aa20-71106d6b3824/details" rel="noopener">Club profile at Rotary International</a>
+</div>
+<h3>Partners featured in this book</h3>
+<ul class="partners"><li><a href="https://tavidraugi.lv/en/" rel="noopener">Tavi Draugi charity</a></li><li><a href="https://rotarylatvia.org/" rel="noopener">Rotary clubs of Latvia</a></li><li><a href="https://enciklopedia.lv/skirklis/91605" rel="noopener">National Encyclopedia of Latvia: Rotary in Latvia</a></li></ul>
+</div>
+<aside class="president"><p><strong>Club meetings</strong></p><p>Tuesdays at 12:00<br/>Hotel Monika, Elizabetes iela 21, Riga, Latvia</p></aside>
+</div>
+</section>
+
 </section>
 </main>
 <div aria-label="Original document page preview" aria-modal="true" class="lightbox" id="page-viewer" role="dialog" tabindex="-1">
@@ -1566,7 +1603,6 @@ body.viewer-open { overflow:hidden; }
 <div>
 <span class="lightbox-title" id="viewer-title">Page 1 / 69</span>
 <span class="lightbox-hint">Use arrows or buttons to move between pages.</span>
-
 </div>
 <div class="lightbox-controls">
 <button aria-label="Previous page" id="viewer-prev-top" type="button"><span>Previous</span></button>
@@ -1581,10 +1617,7 @@ body.viewer-open { overflow:hidden; }
 </div>
 </div>
 <footer class="footer">
-<div class="footer-inner">
-<p>Static bilingual site prepared from the Riga Hansa Rotary Club 30th anniversary PDF. Before official publication, a final editorial review of names, dates and translation style is recommended.</p>
-
-</div>
+<div class="footer-inner"><p>© 1996–2026 Riga Hansa Rotary Club · Rotary International District 2405</p><p>Booklet “Rīgas Hanzas Rotary klubam – 30”. Compiled by Maija Kūle and Gundega Zeltiņa. Photos: personal archives, LETA. English translation of the Latvian original.</p><nav aria-label="Links" class="footer-links"><a href="https://rotarylatvia.org/">Rotary Latvia</a><a href="https://www.rotary.org/">Rotary International</a><a href="https://www.facebook.com/RigaHansaRotary/">Facebook</a><a href="assets/riga-hansa-rotary-30-source.pdf">Source PDF (Latvian)</a></nav></div>
 </footer>
 <script>
 // Language links keep the current page anchor (#page-NN) when switching.
